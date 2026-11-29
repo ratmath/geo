@@ -1,8 +1,8 @@
 // Shared page furniture for the geo docs: the contents column, the theme
 // switch and the code boxes. Add each topic page to PAGES as it is written.
 
-import * as A from "./geo.js?v=553ee9c5fe";
-import { mountRunboxes } from "./runbox.js?v=553ee9c5fe";
+import * as A from "./geo.js?v=23e10ae29c";
+import { mountRunboxes } from "./runbox.js?v=23e10ae29c";
 
 export { A };
 
